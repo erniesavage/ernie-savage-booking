@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Celebrate Nilsson//celebratenilsson.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:celebrate-nilsson-2027-01-15@celebratenilsson.com
+DTSTAMP:20261202T130000Z
+DTSTART;TZID=America/New_York:20270115T183000
+DTEND;TZID=America/New_York:20270115T203000
+SUMMARY:Celebrate Nilsson - Ernie Savage (doors 6:30\, show 7 PM)
+LOCATION:Michiko Studios\, 15 West 39th Street\, 7th floor\, New York\, NY 10018
+DESCRIPTION:A concert portrait of Harry Nilsson. Presenters and agents welcome to walk in\; say your name at the door. Details: https://celebratenilsson.com/presenters
+URL:https://celebratenilsson.com/presenters
+END:VEVENT
+END:VCALENDAR

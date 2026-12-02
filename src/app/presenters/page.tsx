@@ -2,6 +2,7 @@
 // Served at celebratenilsson.com/presenters (add 'presenters' to NILSSON_ONLY_PATHS in src/middleware.ts)
 import VideoTile from '../../components/VideoTile';
 import SeatRequestForm from '../../components/SeatRequestForm';
+import CopyEmail from '../../components/CopyEmail';
 
 const SAMPLER_VIDEO_ID = 'EiU9cZs_jDE';
 const ONE_VIDEO_ID = 'Wa-f31oyW2s';
@@ -99,8 +100,19 @@ const CSS = `
   .cn-date-sub{color:var(--cn-ivory-dim);font-size:17px;margin-top:4px}
   @media (max-width:640px){.cn-date-row{grid-template-columns:1fr}}
 
-  .cn-seat-lede{text-align:center;color:var(--cn-ivory-dim);font-size:17px;margin:26px auto 18px;max-width:52ch}
-  .cn-form{max-width:520px;margin:0 auto}
+  .cn-seat-lede{text-align:center;color:var(--cn-ivory);font-size:clamp(17px,1.6vw,19px);margin:26px auto 18px;max-width:54ch}
+  .cn-venue{font-family:"Fraunces",serif;font-weight:560;font-size:clamp(22px,2.8vw,28px);color:var(--cn-ivory);margin-top:14px}
+  .cn-venue-sub{color:var(--cn-ivory);font-size:clamp(16px,1.5vw,18px);margin-top:6px}
+  .cn-cal{display:inline-block;margin-top:14px;color:var(--cn-gold);text-decoration:none;border-bottom:1px solid var(--cn-gold);font-family:"Archivo",sans-serif;font-size:15px;letter-spacing:.04em}
+  .cn-cal:hover{color:var(--cn-ivory);border-color:var(--cn-ivory)}
+  .cn-seat-or{text-align:center;color:var(--cn-ivory-dim);font-size:16px;margin:16px 0 0}
+  .cn-form-row{display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap}
+  .cn-form-row .cn-field{flex:1 1 180px;margin-bottom:0}
+  .cn-form-row .cn-btn{flex:0 0 auto;width:auto;margin-top:0;padding:14px 24px}
+  .cn-copy{background:none;border:0;padding:0;font:inherit;color:var(--cn-ivory);border-bottom:1px solid var(--cn-gold);cursor:pointer}
+  .cn-copy:hover{color:var(--cn-gold)}
+  .cn-copy-note{margin-left:8px;color:var(--cn-gold);font-size:14px}
+  .cn-form{max-width:640px;margin:0 auto}
   .cn-field{margin-bottom:16px}
   .cn-field label{display:block;font-family:"Archivo",sans-serif;font-size:14px;color:var(--cn-ivory-dim);margin-bottom:6px}
   .cn-field input[type=text],.cn-field input[type=email],.cn-field select,.cn-field textarea{
@@ -167,7 +179,7 @@ export default function PresentersPage() {
             </div>
             <div className="cn-hero-cta">
               <a className="cn-btn cn-btn-big" href="/booking">Book the show</a>
-              <p className="cn-hero-cta-sub">Dates, terms and riders by reply. <a href="mailto:booking@erniesavage.com">booking@erniesavage.com</a></p>
+              <p className="cn-hero-cta-sub">Dates, terms and riders by reply. <CopyEmail /></p>
             </div>
           </div>
         </header>
@@ -181,7 +193,7 @@ export default function PresentersPage() {
             </p>
             <p>
               A narrative concert, American Songbook adjacent: for subscription series, listening rooms, universities,
-              donor evenings and private rooms. It plays anywhere there is a piano and people who remember the radio.
+              donor evenings and private rooms.
             </p>
           </div>
         </section>
@@ -190,13 +202,15 @@ export default function PresentersPage() {
           <div className="cn-wrap">
             <h2 className="cn-h2">See it live during APAP|NYC</h2>
             <div className="cn-date cn-date-center">
-              <div className="cn-date-title">Friday, January 15, 2027 &middot; 7 PM</div>
-              <div className="cn-date-sub">
-                Michiko Studios, 15 West 39th Street, Manhattan &middot; APAP|NYC, day one &middot; the anniversary of Harry&rsquo;s passing
-              </div>
+              <div className="cn-date-title">Friday, January 15, 2027 &middot; doors 6:30, show 7 PM</div>
+              <div className="cn-venue">Michiko Studios</div>
+              <div className="cn-venue-sub">15 West 39th Street, 7th floor, between Fifth and Sixth &middot; two blocks from Bryant Park</div>
+              <div className="cn-venue-sub">A ten-minute walk from the Hilton, straight down Sixth Avenue.</div>
+              <a className="cn-cal" href="/celebrate-nilsson-jan15.ics" download>Add to calendar</a>
             </div>
-            <p className="cn-seat-lede">Presenters and agents: a seat is held for you. Say the word.</p>
+            <p className="cn-seat-lede">Presenters and agents are welcome to walk in. Say your name at the door. If you&rsquo;d like a seat held, leave your name here.</p>
             <SeatRequestForm />
+            <p className="cn-seat-or">Or write to <CopyEmail /></p>
           </div>
         </section>
 
@@ -302,7 +316,7 @@ export default function PresentersPage() {
             <p>
               Dates, terms and riders by reply. Fees are quoted per engagement.
               <br />
-              <a href="mailto:booking@erniesavage.com">booking@erniesavage.com</a>
+              <CopyEmail />
             </p>
             <a className="cn-btn" href="/booking">Book the show</a>
           </div>
