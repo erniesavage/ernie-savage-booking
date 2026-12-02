@@ -9,6 +9,10 @@ const REMEMBER_VIDEO_ID = 'ArgvBJu9GUg';
 const ALL_I_THINK_VIDEO_ID = 'O5sVM04J0_k';
 const OPEN_YOUR_WINDOW_VIDEO_ID = '7MeXxCMfXgk';
 const PLAYLIST_URL = 'https://www.youtube.com/playlist?list=PLFIORj6DlYes';
+const SEAT_MAILTO =
+  'mailto:booking@erniesavage.com' +
+  '?subject=' + encodeURIComponent('A seat on January 15 — Celebrate Nilsson') +
+  '&body=' + encodeURIComponent('Hi Ernie,\n\nI would like a seat at Celebrate Nilsson on Friday, January 15 at Michiko Studios.\n\nName:\nOrganization:\nNumber of seats:\n\nThanks,\n');
 
 const OG_IMAGE = 'https://celebratenilsson.com/images/CN_OG_1200x630.jpg';
 
@@ -248,9 +252,9 @@ export default function PresentersPage() {
                   <div className="cn-date-sub">
                     Michiko Studios, 15 West 39th Street, Manhattan &middot; APAP|NYC, day one &middot; the anniversary of Harry&rsquo;s passing
                   </div>
-                  <div className="cn-date-sub">Presenters and agents: write for a seat.</div>
+                  <div className="cn-date-sub">Presenters and agents: a seat is held for you. Say the word.</div>
                 </div>
-                <a className="cn-btn" href="/booking">Request a seat</a>
+                <a className="cn-btn" href={SEAT_MAILTO}>Request a seat</a>
               </div>
             </div>
           </div>
