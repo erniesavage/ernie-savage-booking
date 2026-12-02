@@ -56,6 +56,10 @@ const CSS = `
   .cn-feature{position:relative;aspect-ratio:16/9;border:1px solid var(--cn-hairline);border-radius:6px;overflow:hidden;background:var(--cn-night-2)}
   .cn-feature iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
   .cn-feature-cap{color:var(--cn-ivory-dim);font-size:15px;margin:10px 0 0;text-align:center}
+  .cn-hero-cta{text-align:center;margin:28px 0 4px}
+  .cn-btn-big{font-size:clamp(17px,2.2vw,21px);padding:18px 44px;border-radius:10px}
+  .cn-hero-cta-sub{color:var(--cn-ivory-dim);font-size:16px;margin:14px 0 0}
+  .cn-hero-cta-sub a{color:var(--cn-ivory);text-decoration:none;border-bottom:1px solid var(--cn-gold)}
 
   .cn-section{padding:44px 0;border-bottom:1px solid var(--cn-hairline)}
   .cn-h2{color:#d9b45a;font-family:"Fraunces",serif;font-weight:340;font-size:clamp(28px,3.8vw,40px);line-height:1.15;text-align:center;margin:0 0 24px}
@@ -160,6 +164,10 @@ export default function PresentersPage() {
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowFullScreen
               />
+            </div>
+            <div className="cn-hero-cta">
+              <a className="cn-btn cn-btn-big" href="/booking">Book the show</a>
+              <p className="cn-hero-cta-sub">Dates, terms and riders by reply. <a href="mailto:booking@erniesavage.com">booking@erniesavage.com</a></p>
             </div>
           </div>
         </header>
