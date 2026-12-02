@@ -200,7 +200,7 @@ export default function PresentersPage() {
 
         <section className="cn-section" id="next">
           <div className="cn-wrap">
-            <h2 className="cn-h2">Live Show Performance for APAP 2027</h2>
+            <h2 className="cn-h2">APAP 2027 Live Show Performance</h2>
             <div className="cn-date cn-date-center">
               <div className="cn-date-title">Friday, January 15, 2027 &middot; doors 6:30, show 7 PM</div>
               <div className="cn-venue">Michiko Studios</div>
