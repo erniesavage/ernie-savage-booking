@@ -161,7 +161,6 @@ export default function PresentersPage() {
                 allowFullScreen
               />
             </div>
-            <p className="cn-feature-cap">Recorded live at Maureen&rsquo;s Jazz Cellar, Nyack, New York. Unedited performances, single camera.</p>
           </div>
         </header>
 
