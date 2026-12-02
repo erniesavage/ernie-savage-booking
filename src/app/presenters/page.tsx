@@ -176,6 +176,20 @@ export default function PresentersPage() {
           </div>
         </section>
 
+        <section className="cn-section" id="next">
+          <div className="cn-wrap">
+            <p className="cn-label">See it live</p>
+            <div className="cn-date">
+              <div className="cn-date-title">Friday, January 15, 2027 &middot; 7 PM</div>
+              <div className="cn-date-sub">
+                Michiko Studios, 15 West 39th Street, Manhattan &middot; APAP|NYC, day one &middot; the anniversary of Harry&rsquo;s passing
+              </div>
+            </div>
+            <p className="cn-seat-lede">Presenters and agents: a seat is held for you. Say the word.</p>
+            <SeatRequestForm />
+          </div>
+        </section>
+
         <section className="cn-section" id="songs">
           <div className="cn-wrap">
             <p className="cn-label">Full songs</p>
@@ -249,20 +263,6 @@ export default function PresentersPage() {
                 </ul>
               </div>
             </div>
-          </div>
-        </section>
-
-        <section className="cn-section" id="next">
-          <div className="cn-wrap">
-            <p className="cn-label">See it live</p>
-            <div className="cn-date">
-              <div className="cn-date-title">Friday, January 15, 2027 &middot; 7 PM</div>
-              <div className="cn-date-sub">
-                Michiko Studios, 15 West 39th Street, Manhattan &middot; APAP|NYC, day one &middot; the anniversary of Harry&rsquo;s passing
-              </div>
-            </div>
-            <p className="cn-seat-lede">Presenters and agents: a seat is held for you. Say the word.</p>
-            <SeatRequestForm />
           </div>
         </section>
 

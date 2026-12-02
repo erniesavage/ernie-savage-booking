@@ -80,7 +80,7 @@ export async function POST(req: Request) {
       subject: 'Celebrate Nilsson — your seat on January 15',
       html: `<div style="font-family:Georgia,serif;font-size:17px;line-height:1.6;color:#222;max-width:560px">
         <p>Your seat is held for Celebrate Nilsson on Friday, January 15, 2027. Doors 6:30, show 7:00, at Michiko Studios, 15 West 39th Street, 7th floor, Manhattan (between Fifth and Sixth Avenues). The lobby is buzzer-entry; someone will be at the door from 6:30.</p>
-        <p>Ten minutes of the show, if you'd like a preview: <a href="https://celebratenilsson.com/presenters">celebratenilsson.com/presenters</a></p>
+        <p>Until then, the live sampler and five full songs are here: <a href="https://www.youtube.com/playlist?list=PLFIORj6DlYes">Celebrate Nilsson, live at Maureen's Jazz Cellar</a></p>
         <p>Looking forward to meeting you.</p>
         <p>Best regards,<br>Ernie Savage</p>
         <p style="font-size:13px;color:#777">Ernie Savage LLC · booking@erniesavage.com · celebratenilsson.com</p>
