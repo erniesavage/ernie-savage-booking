@@ -102,8 +102,8 @@ const CSS = `
 
   .cn-seat-lede{text-align:center;color:var(--cn-ivory);font-size:clamp(17px,1.6vw,19px);margin:26px auto 18px;max-width:54ch}
   .cn-venue{font-family:"Fraunces",serif;font-weight:560;font-size:clamp(22px,2.8vw,28px);color:var(--cn-ivory);margin-top:14px}
-  .cn-venue-sub{color:var(--cn-ivory);font-size:clamp(16px,1.5vw,18px);margin-top:6px}
-  .cn-cal{display:inline-block;margin-top:14px;color:var(--cn-gold);text-decoration:none;border-bottom:1px solid var(--cn-gold);font-family:"Archivo",sans-serif;font-size:15px;letter-spacing:.04em}
+  .cn-venue-sub{color:var(--cn-ivory);font-size:clamp(19px,2.2vw,24px);line-height:1.4;margin-top:8px}
+  .cn-cal{display:inline-block;margin-top:14px;color:var(--cn-gold);text-decoration:none;border-bottom:1px solid var(--cn-gold);font-family:"Archivo",sans-serif;font-size:18px;letter-spacing:.04em}
   .cn-cal:hover{color:var(--cn-ivory);border-color:var(--cn-ivory)}
   .cn-seat-or{text-align:center;color:var(--cn-ivory-dim);font-size:16px;margin:16px 0 0}
   .cn-form-row{display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap}
@@ -200,7 +200,7 @@ export default function PresentersPage() {
 
         <section className="cn-section" id="next">
           <div className="cn-wrap">
-            <h2 className="cn-h2">See it live during APAP|NYC</h2>
+            <h2 className="cn-h2">Live Show Performance for APAP 2027</h2>
             <div className="cn-date cn-date-center">
               <div className="cn-date-title">Friday, January 15, 2027 &middot; doors 6:30, show 7 PM</div>
               <div className="cn-venue">Michiko Studios</div>
