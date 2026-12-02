@@ -58,6 +58,9 @@ const CSS = `
   .cn-feature-cap{color:var(--cn-ivory-dim);font-size:15px;margin:10px 0 0;text-align:center}
 
   .cn-section{padding:44px 0;border-bottom:1px solid var(--cn-hairline)}
+  .cn-h2{font-family:"Fraunces",serif;font-weight:340;font-size:clamp(28px,3.8vw,40px);line-height:1.15;text-align:center;margin:0 0 24px}
+  .cn-date-center{text-align:center}
+  .cn-date-center .cn-date-title{font-size:clamp(22px,3vw,30px)}
   .cn-label{font-family:"Archivo",sans-serif;font-size:13px;letter-spacing:.06em;color:var(--cn-ivory-dim);margin:0 0 14px}
 
   .cn-intro p{font-size:clamp(19px,2.2vw,22px);line-height:1.6;max-width:62ch;margin:0 auto 18px;text-align:center}
@@ -178,8 +181,8 @@ export default function PresentersPage() {
 
         <section className="cn-section" id="next">
           <div className="cn-wrap">
-            <p className="cn-label">See it live</p>
-            <div className="cn-date">
+            <h2 className="cn-h2">See it live</h2>
+            <div className="cn-date cn-date-center">
               <div className="cn-date-title">Friday, January 15, 2027 &middot; 7 PM</div>
               <div className="cn-date-sub">
                 Michiko Studios, 15 West 39th Street, Manhattan &middot; APAP|NYC, day one &middot; the anniversary of Harry&rsquo;s passing
@@ -192,7 +195,7 @@ export default function PresentersPage() {
 
         <section className="cn-section" id="songs">
           <div className="cn-wrap">
-            <p className="cn-label">Full songs</p>
+            <h2 className="cn-h2">Full songs</h2>
             <div className="cn-grid3">
               <VideoTile
                 id={ONE_VIDEO_ID}
@@ -241,7 +244,7 @@ export default function PresentersPage() {
 
         <section className="cn-section" id="format">
           <div className="cn-wrap">
-            <p className="cn-label">The show, practically</p>
+            <h2 className="cn-h2">The show, practically</h2>
             <div className="cn-facts">
               <div>
                 <h3>Format</h3>
@@ -268,7 +271,7 @@ export default function PresentersPage() {
 
         <section className="cn-section" id="ernie">
           <div className="cn-wrap">
-            <p className="cn-label">Ernie Savage</p>
+            <h2 className="cn-h2">Ernie Savage</h2>
             <div className="cn-bio">
               <img src="https://www.erniesavage.com/images/HP_2_Live_At_The_Piano_Maureens_.jpg" alt="Ernie Savage at the grand piano" loading="lazy" />
               <div>
