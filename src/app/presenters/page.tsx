@@ -58,7 +58,7 @@ const CSS = `
   .cn-feature-cap{color:var(--cn-ivory-dim);font-size:15px;margin:10px 0 0;text-align:center}
 
   .cn-section{padding:44px 0;border-bottom:1px solid var(--cn-hairline)}
-  .cn-h2{font-family:"Fraunces",serif;font-weight:340;font-size:clamp(28px,3.8vw,40px);line-height:1.15;text-align:center;margin:0 0 24px}
+  .cn-h2{color:#d9b45a;font-family:"Fraunces",serif;font-weight:340;font-size:clamp(28px,3.8vw,40px);line-height:1.15;text-align:center;margin:0 0 24px}
   .cn-date-center{text-align:center}
   .cn-date-center .cn-date-title{font-size:clamp(22px,3vw,30px)}
   .cn-label{font-family:"Archivo",sans-serif;font-size:13px;letter-spacing:.06em;color:var(--cn-ivory-dim);margin:0 0 14px}
