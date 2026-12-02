@@ -49,8 +49,8 @@ const CSS = `
   .cn-wrap{max-width:1000px;margin:0 auto;padding:0 24px}
 
   .cn-hero{padding:40px 0 0;text-align:center}
-  .cn-hero .cn-label{text-align:center}
-  .cn-hero h1{font-family:"Fraunces",serif;font-weight:340;font-size:clamp(30px,4.4vw,46px);line-height:1.1;margin:6px auto 10px;max-width:22ch}
+  .cn-hero .cn-label{text-align:center;font-size:18px;color:var(--cn-ivory)}
+  .cn-hero h1{color:#d9b45a;font-family:"Fraunces",serif;font-weight:340;font-size:clamp(30px,4.4vw,46px);line-height:1.1;margin:6px auto 10px;max-width:22ch}
   .cn-hero .cn-sub{color:var(--cn-ivory-dim);font-size:19px;margin:0 auto 28px;max-width:56ch}
 
   .cn-feature{position:relative;aspect-ratio:16/9;border:1px solid var(--cn-hairline);border-radius:6px;overflow:hidden;background:var(--cn-night-2)}
@@ -115,7 +115,7 @@ const CSS = `
   .cn-bio p:last-child{margin-bottom:0}
 
   .cn-book{text-align:center}
-  .cn-book h2{font-family:"Fraunces",serif;font-weight:340;font-size:clamp(26px,3.6vw,36px);line-height:1.15;margin:0 auto 10px;max-width:26ch}
+  .cn-book h2{color:#d9b45a;font-family:"Fraunces",serif;font-weight:340;font-size:clamp(26px,3.6vw,36px);line-height:1.15;margin:0 auto 10px;max-width:26ch}
   .cn-book p{color:var(--cn-ivory-dim);max-width:52ch;margin:0 auto 24px;font-size:17px}
   .cn-book p a{color:var(--cn-ivory);text-decoration:none;border-bottom:1px solid var(--cn-gold)}
   .cn-btn{
