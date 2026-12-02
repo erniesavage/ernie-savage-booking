@@ -154,7 +154,7 @@ export default function PresentersPage() {
             <h1>Celebrate Nilsson</h1>
             <p className="cn-sub">
               A concert portrait of Harry Nilsson &mdash; his songs, sung at the piano and on guitar, woven through
-              with the stories behind them. One performer. Ten minutes, live, below.
+              with the stories behind them. One performer. Preview the show below.
             </p>
             <div className="cn-feature">
               <iframe
@@ -188,7 +188,7 @@ export default function PresentersPage() {
 
         <section className="cn-section" id="next">
           <div className="cn-wrap">
-            <h2 className="cn-h2">See it live</h2>
+            <h2 className="cn-h2">See it live during APAP|NYC</h2>
             <div className="cn-date cn-date-center">
               <div className="cn-date-title">Friday, January 15, 2027 &middot; 7 PM</div>
               <div className="cn-date-sub">
