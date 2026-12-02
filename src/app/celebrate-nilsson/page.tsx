@@ -96,7 +96,6 @@ const JSON_LD = {
       url: 'https://celebratenilsson.com',
       description: DESCRIPTION,
     },
-    showEvent('2026-12-06T19:00:00-05:00', '2026-12-06T20:30:00-05:00', '2026-12-06T18:30:00-05:00'),
     showEvent('2027-01-15T19:00:00-05:00', '2027-01-15T20:30:00-05:00', '2027-01-15T18:30:00-05:00'),
   ],
 };
@@ -315,7 +314,7 @@ export default function CelebrateNilssonPage() {
 
         <footer className="cn-foot">
           <div className="cn-wrap">
-            <p><a href="/booking">Bring Celebrate Nilsson to your room &rarr;</a></p>
+            <p><a href="/presenters">Bring Celebrate Nilsson to your room &rarr;</a></p>
             <p>Presented by <a href="https://www.erniesavage.com/#about">Ernie Savage</a></p>
           </div>
         </footer>

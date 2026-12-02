@@ -9,6 +9,7 @@ import type { NextRequest } from 'next/server';
 //   /booking             the booking page
 //   /booking-confirmed   the booking confirmation page
 //   /nerfa               the NERFA 2026 Room 169 schedule (until the conference ends)
+//   /presenters          the presenters/agents page (sampler, songs, format)
 //   Everything else on that address forwards to the same path on www.erniesavage.com.
 //
 // www.erniesavage.com shows everything else, and forwards the
@@ -18,7 +19,7 @@ const NILSSON_ORIGIN = 'https://celebratenilsson.com';
 const ERNIE_ORIGIN = 'https://www.erniesavage.com';
 
 // Pages that live only on celebratenilsson.com (besides the home page).
-const NILSSON_ONLY_PATHS = ['/booking', '/booking-confirmed', '/nerfa'];
+const NILSSON_ONLY_PATHS = ['/booking', '/booking-confirmed', '/nerfa', '/presenters'];
 
 // After the conference, /nerfa sends people to the home page so the printed
 // cards and QR codes keep working. 4:00 AM New York time on Nov 16, 2026 = 09:00 UTC.

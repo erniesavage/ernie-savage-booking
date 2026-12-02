@@ -9,11 +9,6 @@ const SLUG = 'celebrate-nilsson';
 // Add a row here when a show is announced; past dates hide themselves.
 const KNOWN_SHOWS = [
   {
-    date: '2026-12-06',
-    label: 'Sunday, December 6, 2026 · 7 PM',
-    sub: 'Michiko Studios, Midtown NYC · 24-seat room · $35',
-  },
-  {
     date: '2027-01-15',
     label: 'Friday, January 15, 2027 · 7 PM',
     sub: 'Michiko Studios, Midtown NYC · 24-seat room · $35',

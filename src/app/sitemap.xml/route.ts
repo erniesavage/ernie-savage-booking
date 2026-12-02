@@ -4,7 +4,7 @@ import { NextRequest, NextResponse } from 'next/server';
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 
-const NILSSON = ['/', '/booking'];
+const NILSSON = ['/', '/presenters', '/booking'];
 const ERNIE = ['/', '/celebrate-nilsson', '/booking', '/privacy', '/terms', '/sms-consent'];
 
 export function GET(req: NextRequest) {
