@@ -1,4 +1,5 @@
 // src/app/api/inquiry/route.ts — booking inquiries: save to Supabase, notify Ernie, auto-reply with riders attached
+// kind: 'seat' = a presenter/agent asking for a seat at the Jan 15 show (from /presenters): different subject, no riders
 import { NextResponse } from 'next/server';
 import { createClient } from '@supabase/supabase-js';
 import { Resend } from 'resend';
@@ -30,6 +31,7 @@ export async function POST(req: Request) {
   const budget = s(body.budget, 60);
   const message = s(body.message, 4000);
   const source = s(body.source, 120) || 'unknown';
+  const isSeat = s(body.kind, 20) === 'seat';
 
   if (!name) return NextResponse.json({ error: 'Enter your name.' }, { status: 400 });
   if (!EMAIL_RE.test(email)) return NextResponse.json({ error: 'That email address doesn\'t look right.' }, { status: 400 });
@@ -60,17 +62,31 @@ export async function POST(req: Request) {
       from: BOOKING_FROM,
       to: BOOKING_ADDRESS,
       reply_to: email,
-      subject: `Booking inquiry — ${name}${organization ? ` (${organization})` : ''}${format ? ` · ${format}` : ''}`,
+      subject: isSeat
+        ? `Seat request, Jan 15 — ${name}${organization ? ` (${organization})` : ''}`
+        : `Booking inquiry — ${name}${organization ? ` (${organization})` : ''}${format ? ` · ${format}` : ''}`,
       html: `<div style="font-family:Georgia,serif;font-size:16px;line-height:1.5;color:#222;max-width:600px">
-        <p>New Celebrate Nilsson inquiry from ${esc(source)}.</p>
+        <p>${isSeat ? 'Seat request for January 15' : 'New Celebrate Nilsson inquiry'} from ${esc(source)}.</p>
         <table style="border-collapse:collapse;font-size:15px">${rows}</table>
         ${message ? `<p style="white-space:pre-wrap;border-left:3px solid #ddd;padding-left:12px;margin-top:16px">${esc(message)}</p>` : ''}
         <p style="color:#777;font-size:13px">Reply to this email to answer them directly.</p>
       </div>`,
     }).catch((e: unknown) => console.error('inquiry: notify error', e)),
 
-    // 2) Auto-reply to the presenter, riders attached
-    resend.emails.send({
+    // 2) Auto-reply: seat confirmation (no riders) or booking reply with riders attached
+    isSeat ? resend.emails.send({
+      from: BOOKING_FROM,
+      to: email,
+      subject: 'Celebrate Nilsson — your seat on January 15',
+      html: `<div style="font-family:Georgia,serif;font-size:17px;line-height:1.6;color:#222;max-width:560px">
+        <p>Your seat is held for Celebrate Nilsson on Friday, January 15, 2027. Doors 6:30, show 7:00, at Michiko Studios, 15 West 39th Street, 7th floor, Manhattan (between Fifth and Sixth Avenues). The lobby is buzzer-entry; someone will be at the door from 6:30.</p>
+        <p>Ten minutes of the show, if you'd like a preview: <a href="https://celebratenilsson.com/presenters">celebratenilsson.com/presenters</a></p>
+        <p>Looking forward to meeting you.</p>
+        <p>Best regards,<br>Ernie Savage</p>
+        <p style="font-size:13px;color:#777">Ernie Savage LLC · booking@erniesavage.com · celebratenilsson.com</p>
+      </div>`,
+    }).catch((e: unknown) => console.error('inquiry: seat reply error', e))
+    : resend.emails.send({
       from: BOOKING_FROM,
       to: email,
       subject: 'Celebrate Nilsson — your inquiry',

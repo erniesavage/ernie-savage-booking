@@ -1,6 +1,7 @@
 // src/app/presenters/page.tsx — Celebrate Nilsson, for presenters and agents
 // Served at celebratenilsson.com/presenters (add 'presenters' to NILSSON_ONLY_PATHS in src/middleware.ts)
 import VideoTile from '../../components/VideoTile';
+import SeatRequestForm from '../../components/SeatRequestForm';
 
 const SAMPLER_VIDEO_ID = 'EiU9cZs_jDE';
 const ONE_VIDEO_ID = 'Wa-f31oyW2s';
@@ -9,10 +10,6 @@ const REMEMBER_VIDEO_ID = 'ArgvBJu9GUg';
 const ALL_I_THINK_VIDEO_ID = 'O5sVM04J0_k';
 const OPEN_YOUR_WINDOW_VIDEO_ID = '7MeXxCMfXgk';
 const PLAYLIST_URL = 'https://www.youtube.com/playlist?list=PLFIORj6DlYes';
-const SEAT_MAILTO =
-  'mailto:booking@erniesavage.com' +
-  '?subject=' + encodeURIComponent('A seat on January 15 — Celebrate Nilsson') +
-  '&body=' + encodeURIComponent('Hi Ernie,\n\nI would like a seat at Celebrate Nilsson on Friday, January 15 at Michiko Studios.\n\nName:\nOrganization:\nNumber of seats:\n\nThanks,\n');
 
 const OG_IMAGE = 'https://celebratenilsson.com/images/CN_OG_1200x630.jpg';
 
@@ -94,6 +91,19 @@ const CSS = `
   .cn-date-title{font-family:"Fraunces",serif;font-weight:560;font-size:clamp(20px,2.6vw,26px);line-height:1.2}
   .cn-date-sub{color:var(--cn-ivory-dim);font-size:17px;margin-top:4px}
   @media (max-width:640px){.cn-date-row{grid-template-columns:1fr}}
+
+  .cn-seat-lede{text-align:center;color:var(--cn-ivory-dim);font-size:17px;margin:26px auto 18px;max-width:52ch}
+  .cn-form{max-width:520px;margin:0 auto}
+  .cn-field{margin-bottom:16px}
+  .cn-field label{display:block;font-family:"Archivo",sans-serif;font-size:14px;color:var(--cn-ivory-dim);margin-bottom:6px}
+  .cn-field input[type=text],.cn-field input[type=email],.cn-field select,.cn-field textarea{
+    width:100%;font-family:"Newsreader",Georgia,serif;font-size:18px;color:var(--cn-ivory);
+    background:var(--cn-night-2);border:1px solid var(--cn-hairline);border-radius:6px;padding:11px 14px;}
+  .cn-field textarea{resize:vertical}
+  .cn-field input:focus-visible,.cn-field select:focus-visible,.cn-field textarea:focus-visible{outline:2px solid var(--cn-gold);outline-offset:2px}
+  .cn-form .cn-btn{display:block;width:100%;margin-top:18px}
+  .cn-btn:disabled{opacity:.6;cursor:default}
+  .cn-msg{margin-top:14px;text-align:center;font-size:17px} .cn-msg.ok{color:var(--cn-gold)} .cn-msg.err{color:#e08a7a}
 
   .cn-bio{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:30px;align-items:center}
   @media (max-width:720px){.cn-bio{grid-template-columns:1fr}}
@@ -246,17 +256,13 @@ export default function PresentersPage() {
           <div className="cn-wrap">
             <p className="cn-label">See it live</p>
             <div className="cn-date">
-              <div className="cn-date-row">
-                <div>
-                  <div className="cn-date-title">Friday, January 15, 2027 &middot; 7 PM</div>
-                  <div className="cn-date-sub">
-                    Michiko Studios, 15 West 39th Street, Manhattan &middot; APAP|NYC, day one &middot; the anniversary of Harry&rsquo;s passing
-                  </div>
-                  <div className="cn-date-sub">Presenters and agents: a seat is held for you. Say the word.</div>
-                </div>
-                <a className="cn-btn" href={SEAT_MAILTO}>Request a seat</a>
+              <div className="cn-date-title">Friday, January 15, 2027 &middot; 7 PM</div>
+              <div className="cn-date-sub">
+                Michiko Studios, 15 West 39th Street, Manhattan &middot; APAP|NYC, day one &middot; the anniversary of Harry&rsquo;s passing
               </div>
             </div>
+            <p className="cn-seat-lede">Presenters and agents: a seat is held for you. Say the word.</p>
+            <SeatRequestForm />
           </div>
         </section>
 
