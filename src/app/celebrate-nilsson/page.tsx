@@ -1,14 +1,16 @@
-// src/app/celebrate-nilsson/page.tsx — Celebrate Nilsson landing page (layout v2: dates first)
+// src/app/celebrate-nilsson/page.tsx — Celebrate Nilsson landing page (layout v2: dates first; Dec 1, 2026 video IDs)
 // Served at the root of celebratenilsson.com (via src/middleware.ts) and at erniesavage.com/celebrate-nilsson
 import NilssonSignup from '../../components/NilssonSignup';
 import NilssonTickets from '../../components/NilssonTickets';
 import VideoTile from '../../components/VideoTile';
 
 // ---- EDIT HERE: paste each YouTube video ID (the part after v= or youtu.be/) as the uploads go up. Empty = "Coming soon" tile. ----
-const REMEMBER_VIDEO_ID = 'rzqhQB1Y3E8';
-const ALL_I_THINK_VIDEO_ID = '-8Zw_pn52OE';
-const WITHOUT_HER_VIDEO_ID = 'RljIwC-tnOA';
-const OPEN_YOUR_WINDOW_VIDEO_ID = '_e9uzTsMRmM';
+const SAMPLER_VIDEO_ID = 'EiU9cZs_jDE';
+const ONE_VIDEO_ID = 'Wa-f31oyW2s';
+const REMEMBER_VIDEO_ID = 'ArgvBJu9GUg';
+const ALL_I_THINK_VIDEO_ID = 'O5sVM04J0_k';
+const WITHOUT_HER_VIDEO_ID = 'gmlWeuyvknQ';
+const OPEN_YOUR_WINDOW_VIDEO_ID = '7MeXxCMfXgk';
 
 const OG_IMAGE = 'https://celebratenilsson.com/images/CN_OG_1200x630.jpg';
 
@@ -133,6 +135,9 @@ const CSS = `
 
   .cn-grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
   @media (max-width:820px){.cn-grid3{grid-template-columns:1fr}}
+  .cn-grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+  @media (max-width:820px){.cn-grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width:520px){.cn-grid4{grid-template-columns:1fr}}
   .cn-vid{position:relative;aspect-ratio:16/9;border:1px solid var(--cn-hairline);border-radius:6px;overflow:hidden;background:var(--cn-night-2)}
   .cn-vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
   .cn-vid-btn{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:var(--cn-night-2);cursor:pointer}
@@ -249,16 +254,16 @@ export default function CelebrateNilssonPage() {
             <p className="cn-label">Watch</p>
             <div className="cn-grid3">
               <VideoTile
-                id="v_7iWAQnzW4"
-                title="Live show highlights"
-                sub="Songs, stories, and a room singing along."
-                alt="Celebrate Nilsson — Live Show Highlights"
+                id={SAMPLER_VIDEO_ID}
+                title="Live show sampler"
+                sub="Ten minutes of the show: the songs, the stories, and a room singing along."
+                alt="Celebrate Nilsson — Live Show Sampler"
               />
               <VideoTile
-                id={REMEMBER_VIDEO_ID}
-                title="Remember (Christmas)"
-                sub="One of Harry's most loved, and one of his most tender."
-                alt="Remember (Christmas) — Harry Nilsson cover, live"
+                id={ONE_VIDEO_ID}
+                title="One"
+                sub="Harry wrote it in 1968. The room knows it in four notes."
+                alt="One — Harry Nilsson cover, live"
               />
               <VideoTile
                 id="FhMtc1kIJ8A"
@@ -268,10 +273,14 @@ export default function CelebrateNilssonPage() {
               />
             </div>
 
-            {(ALL_I_THINK_VIDEO_ID || WITHOUT_HER_VIDEO_ID || OPEN_YOUR_WINDOW_VIDEO_ID) && (
-            <>
             <p className="cn-label cn-label-2">More from the show</p>
-            <div className="cn-grid3">
+            <div className="cn-grid4">
+              <VideoTile
+                id={REMEMBER_VIDEO_ID}
+                title="Remember (Christmas)"
+                sub="One of Harry's most loved, and one of his most tender."
+                alt="Remember (Christmas) — Harry Nilsson cover, live"
+              />
               <VideoTile
                 id={ALL_I_THINK_VIDEO_ID}
                 title="All I Think About Is You"
@@ -291,8 +300,6 @@ export default function CelebrateNilssonPage() {
                 alt="Open Your Window — Harry Nilsson cover, live"
               />
             </div>
-            </>
-            )}
           </div>
         </section>
 
