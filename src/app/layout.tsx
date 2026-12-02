@@ -67,6 +67,15 @@ export function generateMetadata(): Metadata {
   return currentSite() === 'nilsson' ? NILSSON : ERNIE;
 }
 
+// Celebrate Nilsson header: larger, brighter menu with a solid gold Book the show button (Dec 1, 2026).
+const CN_NAV_CSS = `
+  .cn-nav .logo{font-size:clamp(17px,1.6vw,22px);letter-spacing:.18em;color:#efe7d5}
+  .cn-nav .nav-links a{font-size:clamp(14px,1.25vw,17px);letter-spacing:.12em;color:#efe7d5;opacity:1}
+  .cn-nav .nav-links a:hover{color:#d9b45a}
+  .cn-nav .nav-links a.cn-nav-book{color:#141821;background:#d9b45a;border-radius:8px;padding:10px 18px;font-weight:600}
+  .cn-nav .nav-links a.cn-nav-book:hover{color:#141821;background:#f2c230}
+`;
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const site = currentSite();
 
@@ -82,6 +91,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             gtag('config', 'G-GBFTTC1KRL');
           `}
         </Script>
+        {site === 'nilsson' ? <style dangerouslySetInnerHTML={{ __html: CN_NAV_CSS }} /> : null}
       </head>
       <body>
         {site === 'nilsson' ? (
@@ -91,9 +101,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </Link>
             <div className="nav-links">
               <Link href="/#watch">Watch</Link>
-              <Link href="/booking">Book the show</Link>
+              <Link href="/presenters">For presenters</Link>
               <Link href="/#signup">Sign up</Link>
               <a href="https://www.erniesavage.com/#about">Ernie Savage</a>
+              <Link href="/booking" className="cn-nav-book">Book the show</Link>
             </div>
           </nav>
         ) : (
