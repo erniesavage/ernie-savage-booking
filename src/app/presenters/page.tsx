@@ -272,7 +272,7 @@ export default function PresentersPage() {
                 <ul>
                   <li>Solo performance: piano, guitar and voice</li>
                   <li>75 to 90 minutes, one set or two</li>
-                  <li>Rooms from 40 to 300 seats; theaters, series, universities, private evenings</li>
+                  <li>Rooms of any size: theaters, series, universities, private evenings</li>
                   <li>Optional: paired with a guest artist for a double bill</li>
                 </ul>
               </div>
