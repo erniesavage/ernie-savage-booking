@@ -15,7 +15,7 @@ const PLAYLIST_URL = 'https://www.youtube.com/playlist?list=PLFIORj6DlYes';
 const OG_IMAGE = 'https://celebratenilsson.com/images/CN_OG_1200x630.jpg';
 
 const DESCRIPTION =
-  'Celebrate Nilsson for presenters: a concert portrait of Harry Nilsson — his songs, sung at the piano and on guitar, woven through with the stories behind them — by Ernie Savage, who was friends with Harry in their shared hometown of Nyack, New York. Ten-minute live sampler, full songs, format and technical notes.';
+  'Celebrate Nilsson for presenters: a concert portrait of Harry Nilsson — his songs, sung at the piano and on guitar, woven through with the stories behind them — by Ernie Savage, who was friends with Harry in their shared hometown of Nyack, New York. A sample video with a collection of songs to preview, format and technical notes.';
 
 export const metadata = {
   title: 'Celebrate Nilsson — For Presenters',
@@ -166,7 +166,7 @@ export default function PresentersPage() {
             <h1>Celebrate Nilsson</h1>
             <p className="cn-sub">
               A concert portrait of Harry Nilsson &mdash; his songs, sung at the piano and on guitar, woven through
-              with the stories behind them. One performer. Preview the show below.
+              with the stories behind them. A solo performance. Preview the show below.
             </p>
             <div className="cn-feature">
               <iframe
@@ -192,8 +192,8 @@ export default function PresentersPage() {
               everyone knows without knowing who wrote them.
             </p>
             <p>
-              A narrative concert, American Songbook adjacent: for subscription series, listening rooms, universities,
-              donor evenings and private rooms.
+              A narrative concert for the audiences who turn out for American Songbook and singer-songwriter
+              evenings. For subscription series, listening rooms, universities, donor evenings and private rooms.
             </p>
           </div>
         </section>
@@ -203,7 +203,7 @@ export default function PresentersPage() {
             <h2 className="cn-h2">APAP 2027 Live Show Performance</h2>
             <div className="cn-date cn-date-center">
               <div className="cn-date-title">Friday, January 15, 2027 &middot; doors 6:30, show 7 PM</div>
-              <div className="cn-venue">Michiko Studios</div>
+              <div className="cn-venue">Michiko Studios, Studio 3</div>
               <div className="cn-venue-sub">15 West 39th Street, 7th floor, between Fifth and Sixth &middot; two blocks from Bryant Park</div>
               <div className="cn-venue-sub">A ten-minute walk from the Hilton, straight down Sixth Avenue.</div>
               <a className="cn-cal" href="/celebrate-nilsson-jan15.ics" download>Add to calendar</a>
@@ -219,12 +219,6 @@ export default function PresentersPage() {
             <h2 className="cn-h2">Full songs</h2>
             <div className="cn-grid3">
               <VideoTile
-                id={ONE_VIDEO_ID}
-                title="One"
-                sub="Harry wrote it in 1968. The room knows it in four notes."
-                alt="One — Harry Nilsson cover, live"
-              />
-              <VideoTile
                 id={WITHOUT_HER_VIDEO_ID}
                 title="Without Her"
                 sub="On guitar. Harry at his most exposed."
@@ -236,19 +230,25 @@ export default function PresentersPage() {
                 sub="One of Harry's most loved, and one of his most tender."
                 alt="Remember (Christmas) — Harry Nilsson cover, live"
               />
-            </div>
-            <div className="cn-grid3" style={{ marginTop: 22 }}>
-              <VideoTile
-                id={ALL_I_THINK_VIDEO_ID}
-                title="All I Think About Is You"
-                sub="A ballad most people have never heard Harry sing."
-                alt="All I Think About Is You — Harry Nilsson cover, live"
-              />
               <VideoTile
                 id={OPEN_YOUR_WINDOW_VIDEO_ID}
                 title="Open Your Window"
                 sub="The jazz version. Harry the singer, before the hits."
                 alt="Open Your Window — Harry Nilsson cover, live"
+              />
+            </div>
+            <div className="cn-grid3" style={{ marginTop: 22 }}>
+              <VideoTile
+                id={ONE_VIDEO_ID}
+                title="One"
+                sub="Harry wrote it in 1968. The room knows it in four notes."
+                alt="One — Harry Nilsson cover, live"
+              />
+              <VideoTile
+                id={ALL_I_THINK_VIDEO_ID}
+                title="All I Think About Is You"
+                sub="A ballad most people have never heard Harry sing."
+                alt="All I Think About Is You — Harry Nilsson cover, live"
               />
               <VideoTile
                 id="FhMtc1kIJ8A"
@@ -258,7 +258,7 @@ export default function PresentersPage() {
               />
             </div>
             <p className="cn-more">
-              All six in order: <a href={PLAYLIST_URL} target="_blank" rel="noopener">the playlist on YouTube &rarr;</a>
+              All six on YouTube: <a href={PLAYLIST_URL} target="_blank" rel="noopener">open the playlist &rarr;</a>
             </p>
           </div>
         </section>
@@ -270,7 +270,7 @@ export default function PresentersPage() {
               <div>
                 <h3>Format</h3>
                 <ul>
-                  <li>One performer: piano, guitar and voice</li>
+                  <li>Solo performance: piano, guitar and voice</li>
                   <li>75 to 90 minutes, one set or two</li>
                   <li>Rooms from 40 to 300 seats; theaters, series, universities, private evenings</li>
                   <li>Optional: paired with a guest artist for a double bill</li>
