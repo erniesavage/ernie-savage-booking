@@ -4,11 +4,11 @@ import BookingForm from '../../components/BookingForm';
 export const metadata = {
   title: 'Book Celebrate Nilsson',
   description:
-    'Bring Celebrate Nilsson to your room — listening rooms and theaters, house concerts and private events, corporate and special events. One performer, piano and guitar.',
+    'Bring Celebrate Nilsson to your room — listening rooms and theaters, house concerts and private events, corporate and special events. A solo performance on piano, guitar and voice.',
   alternates: { canonical: 'https://celebratenilsson.com/booking' },
   openGraph: {
     title: 'Book Celebrate Nilsson',
-    description: 'One performer, piano and guitar, seventy-five to ninety minutes. Listening rooms, house concerts, corporate evenings.',
+    description: 'A solo performance on piano, guitar and voice, seventy-five to ninety minutes. Listening rooms, house concerts, corporate evenings.',
     url: 'https://celebratenilsson.com/booking',
     siteName: 'Celebrate Nilsson',
     type: 'website',
@@ -59,7 +59,7 @@ export default function BookingPage() {
           <div className="cn-wrap">
             <h1>Bring Celebrate Nilsson to your room</h1>
             <p>
-              Celebrate Nilsson travels light: one performer, piano and guitar, seventy-five to ninety minutes,
+              Celebrate Nilsson travels light: a solo performance on piano, guitar and voice, seventy-five to ninety minutes,
               no band. It has played a jazz cellar, a private studio, and a room full of songwriters after
               midnight, and it fits anywhere an audience can go quiet for a ballad and loud for &ldquo;Coconut.&rdquo;
             </p>

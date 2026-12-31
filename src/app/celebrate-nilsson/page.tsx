@@ -66,7 +66,7 @@ function showEvent(startIso: string, endIso: string, doorIso: string) {
     name: 'Celebrate Nilsson — The Songs and Story of Harry Nilsson',
     url: 'https://celebratenilsson.com',
     description:
-      'An intimate concert portrait of Harry Nilsson — his songs, that voice, the strange and funny stories, and the music he never took on the road — presented and performed by Ernie Savage, who was friends with Harry in their shared hometown of Nyack, New York. One performer, piano, guitar and voice.',
+      'An intimate concert portrait of Harry Nilsson — his songs, that voice, the strange and funny stories, and the music he never took on the road — presented and performed by Ernie Savage, who was friends with Harry in their shared hometown of Nyack, New York. A solo performance on piano, guitar and voice.',
     startDate: startIso,
     endDate: endIso,
     doorTime: doorIso,
@@ -226,7 +226,7 @@ export default function CelebrateNilssonPage() {
             <p>
               Celebrate Nilsson is an intimate concert portrait of Harry Nilsson &mdash; his songs, that voice,
               the strange and funny stories, and the music he never took on the road &mdash; presented and
-              performed by Ernie Savage, who was friends with Harry in their shared hometown of Nyack, New York. One performer, piano, guitar and voice. It plays
+              performed by Ernie Savage, who was friends with Harry in their shared hometown of Nyack, New York. A solo performance on piano, guitar and voice. It plays
               listening rooms, theaters and private evenings anywhere, and it is the only Harry Nilsson tribute
               show built on firsthand accounts.
             </p>
@@ -255,7 +255,7 @@ export default function CelebrateNilssonPage() {
               <VideoTile
                 id={SAMPLER_VIDEO_ID}
                 title="Live show sampler"
-                sub="Ten minutes of the show: the songs, the stories, and a room singing along."
+                sub="Songs, stories, and a room singing along."
                 alt="Celebrate Nilsson — Live Show Sampler"
               />
               <VideoTile
